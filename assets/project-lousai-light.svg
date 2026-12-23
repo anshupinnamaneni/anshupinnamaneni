@@ -1,39 +1,48 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="414" height="162" viewBox="0 0 414 162" role="img" aria-label="lousai: your own jarvis — turns messy student texts">
   <defs>
+    <linearGradient id="lp-bar-lousai" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="49%" stop-color="#FCE8F1"/>
+      <stop offset="52%" stop-color="#FFB8D7" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#FCE8F1"/>
+    </linearGradient>
+    <linearGradient id="lp-bg-lousai" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFF7FB"/>
+    </linearGradient>
     <style>
-      .title { font-family: "Palatino Linotype", "Book Antiqua", Georgia, serif; font-style: italic; font-weight: 700; font-size: 18.5px; letter-spacing: 0.3px; }
-      .desc { font-family: "Segoe UI", system-ui, -apple-system, sans-serif; font-size: 11.4px; }
+      .title { font-family: "Palatino Linotype", "Book Antiqua", Georgia, serif; font-style: italic; font-weight: 700; font-size: 18.8px; letter-spacing: 0.3px; }
+      .desc { font-family: "Segoe UI", system-ui, sans-serif; font-size: 11.4px; }
       .mono-xs { font-family: ui-monospace, "Cascadia Code", Menlo, Consolas, monospace; font-size: 9.4px; }
       .tag { font-family: ui-monospace, "Cascadia Code", Menlo, Consolas, monospace; font-size: 9px; }
     </style>
   </defs>
 
-  <rect x="2" y="2" width="410" height="158" rx="16" fill="#FFFFFF" stroke="#CEE0D0" stroke-width="1.2"/>
-  <path d="M2 18 Q2 2 18 2 L396 2 Q412 2 412 18 L412 34 L2 34 Z" fill="#F2F8F2"/>
-  <line x1="2" y1="34" x2="412" y2="34" stroke="#D7E6D8" stroke-width="1"/>
+  <rect x="2" y="2" width="410" height="158" rx="18" fill="url(#lp-bg-lousai)" stroke="#EBC0D4" stroke-width="1.2"/>
+  <rect x="4" y="4" width="406" height="154" rx="16" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.9"/>
+  <path d="M3 19 Q3 3 19 3 L395 3 Q411 3 411 19 L411 35 L3 35 Z" fill="url(#lp-bar-lousai)"/>
+  <line x1="3" y1="35" x2="411" y2="35" stroke="#EBC6D8" stroke-width="0.9"/>
 
-  <!-- Winamp-inspired mini header bar -->
-  <circle cx="18" cy="18" r="4" fill="#E47A9A"/>
-  <text x="29" y="21.5" class="mono-xs" fill="#8BA08E">01.repo</text>
-  <rect x="332.6" y="9" width="61.4" height="18" rx="9" fill="#FCECF1" stroke="#E47A9A" stroke-width="0.7" opacity="0.95"/>
-  <text x="363.3" y="21" text-anchor="middle" class="mono-xs" fill="#E47A9A">private</text>
+  <g><circle cx="19.0" cy="19.0" r="4.8" fill="#E85D97" stroke="#FFFFFF" stroke-width="0.7"/><ellipse cx="19.0" cy="18.1" rx="4.1" ry="3.3" fill="#FFB8D7" opacity="0.72"/><ellipse cx="19.0" cy="17.0" rx="2.7" ry="1.3" fill="#FFFFFF" opacity="0.88"/><ellipse cx="19.0" cy="21.6" rx="2.4" ry="1.0" fill="#FFFFFF" opacity="0.38"/></g>
+  <text x="30" y="22.4" class="mono-xs" fill="#8C6378">01.repo</text>
 
-  <!-- Motif icon tile -->
-  <rect x="20" y="47" width="32" height="32" rx="10" fill="#FCECF1"/>
-  <g transform="translate(36,63)"><path d="M0 -8 C1.4 -2.5 2.5 -1.4 8 0 C2.5 1.4 1.4 2.5 0 8 C-1.4 2.5 -2.5 1.4 -8 0 C-2.5 -1.4 -1.4 -2.5 0 -8 Z" fill="#E47A9A"/></g>
+  <rect x="331.9" y="9.5" width="62.1" height="18" rx="9" fill="#FFFFFF" stroke="#E85D97" stroke-width="0.7" opacity="0.92"/>
+  <text x="362.9" y="21.5" text-anchor="middle" class="mono-xs" fill="#E85D97">private</text>
 
-  <!-- Title + kaomoji -->
-  <text x="62" y="68" class="title" fill="#334036">lousai</text>
-  <text x="394" y="66" text-anchor="end" class="mono-xs" fill="#E47A9A">( •̀ᴗ•́ )و ✧</text>
+  <!-- Glossy Aero icon tile -->
+  <rect x="20" y="47" width="34" height="34" rx="11" fill="#FFB8D7" opacity="0.42" stroke="#E85D97" stroke-width="0.6"/>
+  <rect x="23" y="49" width="28" height="11" rx="5.5" fill="#FFFFFF" opacity="0.72"/>
+  <g transform="translate(37,64)"><path d="M0 -8 C1.4 -2.5 2.5 -1.4 8 0 C2.5 1.4 1.4 2.5 0 8 C-1.4 2.5 -2.5 1.4 -8 0 C-2.5 -1.4 -1.4 -2.5 0 -8 Z" fill="#E85D97"/></g>
 
-  <!-- Concise description -->
-  <text x="20" y="96" class="desc" fill="#5D7362">your own jarvis — turns messy student texts</text>
-  <text x="20" y="112" class="desc" fill="#5D7362">into structured tasks &amp; deadlines via gemini.</text>
+  <text x="64" y="69.5" class="title" fill="#3D2434">lousai</text>
+  <text x="394" y="67.5" text-anchor="end" class="mono-xs" fill="#E85D97">( •̀ᴗ•́ )و ✧</text>
 
-  <!-- Tech tag pills -->
-  <rect x="20.0" y="122" width="55.8" height="20" rx="10" fill="#F6FAF6" stroke="#D7E6D8" stroke-width="0.9"/><text x="47.9" y="135.2" text-anchor="middle" class="tag" fill="#5D7362">Python</text><rect x="81.8" y="122" width="81.0" height="20" rx="10" fill="#F6FAF6" stroke="#D7E6D8" stroke-width="0.9"/><text x="122.3" y="135.2" text-anchor="middle" class="tag" fill="#5D7362">Gemini API</text><rect x="168.8" y="122" width="68.4" height="20" rx="10" fill="#F6FAF6" stroke="#D7E6D8" stroke-width="0.9"/><text x="203.0" y="135.2" text-anchor="middle" class="tag" fill="#5D7362">Pydantic</text><rect x="243.2" y="122" width="55.8" height="20" rx="10" fill="#F6FAF6" stroke="#D7E6D8" stroke-width="0.9"/><text x="271.1" y="135.2" text-anchor="middle" class="tag" fill="#5D7362">SQLite</text>
+  <text x="20" y="97" class="desc" fill="#6F4C5F">your own jarvis — turns messy student texts</text>
+  <text x="20" y="113" class="desc" fill="#6F4C5F">into structured tasks &amp; deadlines via gemini.</text>
 
-  <!-- Subtle bottom-right play/open cue (nod to Winamp card inspo) -->
-  <circle cx="386" cy="132" r="10.5" fill="#FCECF1" stroke="#E47A9A" stroke-width="0.8"/>
-  <polygon points="384,128 384,136 391,132" fill="#E47A9A"/>
+  <rect x="20.0" y="122" width="55.8" height="20" rx="10" fill="#FDF7FA" stroke="#EBCBD9" stroke-width="0.9"/><text x="47.9" y="135.2" text-anchor="middle" class="tag" fill="#6F4C5F">Python</text><rect x="81.8" y="122" width="81.0" height="20" rx="10" fill="#FDF7FA" stroke="#EBCBD9" stroke-width="0.9"/><text x="122.3" y="135.2" text-anchor="middle" class="tag" fill="#6F4C5F">Gemini API</text><rect x="168.8" y="122" width="68.4" height="20" rx="10" fill="#FDF7FA" stroke="#EBCBD9" stroke-width="0.9"/><text x="203.0" y="135.2" text-anchor="middle" class="tag" fill="#6F4C5F">Pydantic</text><rect x="243.2" y="122" width="55.8" height="20" rx="10" fill="#FDF7FA" stroke="#EBCBD9" stroke-width="0.9"/><text x="271.1" y="135.2" text-anchor="middle" class="tag" fill="#6F4C5F">SQLite</text>
+
+  <!-- Glossy Aqua play/open orb -->
+  <g><circle cx="384.0" cy="132.0" r="11.5" fill="#E85D97" stroke="#FFFFFF" stroke-width="0.7"/><ellipse cx="384.0" cy="129.9" rx="9.9" ry="7.8" fill="#FFB8D7" opacity="0.72"/><ellipse cx="384.0" cy="127.2" rx="6.4" ry="3.2" fill="#FFFFFF" opacity="0.88"/><ellipse cx="384.0" cy="138.2" rx="5.8" ry="2.3" fill="#FFFFFF" opacity="0.38"/></g>
+  <polygon points="382,127.6 382,136.4 390,132" fill="#FFFFFF" stroke="#E85D97" stroke-width="0.55" opacity="0.96"/>
 </svg>

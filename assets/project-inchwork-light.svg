@@ -1,39 +1,48 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="414" height="162" viewBox="0 0 414 162" role="img" aria-label="inchwork-redesign: modern website redesign &amp; smooth motion">
   <defs>
+    <linearGradient id="lp-bar-inchwork" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="49%" stop-color="#F4ECFD"/>
+      <stop offset="52%" stop-color="#E1CBFF" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#F4ECFD"/>
+    </linearGradient>
+    <linearGradient id="lp-bg-inchwork" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFF7FB"/>
+    </linearGradient>
     <style>
-      .title { font-family: "Palatino Linotype", "Book Antiqua", Georgia, serif; font-style: italic; font-weight: 700; font-size: 18.5px; letter-spacing: 0.3px; }
-      .desc { font-family: "Segoe UI", system-ui, -apple-system, sans-serif; font-size: 11.4px; }
+      .title { font-family: "Palatino Linotype", "Book Antiqua", Georgia, serif; font-style: italic; font-weight: 700; font-size: 18.8px; letter-spacing: 0.3px; }
+      .desc { font-family: "Segoe UI", system-ui, sans-serif; font-size: 11.4px; }
       .mono-xs { font-family: ui-monospace, "Cascadia Code", Menlo, Consolas, monospace; font-size: 9.4px; }
       .tag { font-family: ui-monospace, "Cascadia Code", Menlo, Consolas, monospace; font-size: 9px; }
     </style>
   </defs>
 
-  <rect x="2" y="2" width="410" height="158" rx="16" fill="#FFFFFF" stroke="#CEE0D0" stroke-width="1.2"/>
-  <path d="M2 18 Q2 2 18 2 L396 2 Q412 2 412 18 L412 34 L2 34 Z" fill="#F2F8F2"/>
-  <line x1="2" y1="34" x2="412" y2="34" stroke="#D7E6D8" stroke-width="1"/>
+  <rect x="2" y="2" width="410" height="158" rx="18" fill="url(#lp-bg-inchwork)" stroke="#EBC0D4" stroke-width="1.2"/>
+  <rect x="4" y="4" width="406" height="154" rx="16" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.9"/>
+  <path d="M3 19 Q3 3 19 3 L395 3 Q411 3 411 19 L411 35 L3 35 Z" fill="url(#lp-bar-inchwork)"/>
+  <line x1="3" y1="35" x2="411" y2="35" stroke="#EBC6D8" stroke-width="0.9"/>
 
-  <!-- Winamp-inspired mini header bar -->
-  <circle cx="18" cy="18" r="4" fill="#B88AC7"/>
-  <text x="29" y="21.5" class="mono-xs" fill="#8BA08E">05.repo</text>
-  <rect x="314.0" y="9" width="80.0" height="18" rx="9" fill="#F4EDF8" stroke="#B88AC7" stroke-width="0.7" opacity="0.95"/>
-  <text x="354.0" y="21" text-anchor="middle" class="mono-xs" fill="#B88AC7">web design</text>
+  <g><circle cx="19.0" cy="19.0" r="4.8" fill="#A774E0" stroke="#FFFFFF" stroke-width="0.7"/><ellipse cx="19.0" cy="18.1" rx="4.1" ry="3.3" fill="#E1CBFF" opacity="0.72"/><ellipse cx="19.0" cy="17.0" rx="2.7" ry="1.3" fill="#FFFFFF" opacity="0.88"/><ellipse cx="19.0" cy="21.6" rx="2.4" ry="1.0" fill="#FFFFFF" opacity="0.38"/></g>
+  <text x="30" y="22.4" class="mono-xs" fill="#8C6378">05.repo</text>
 
-  <!-- Motif icon tile -->
-  <rect x="20" y="47" width="32" height="32" rx="10" fill="#F4EDF8"/>
-  <g transform="translate(36,63)"><path d="M-7 7 L-7 -1 A7 7 0 0 1 7 -1 L7 7 Z" fill="none" stroke="#B88AC7" stroke-width="2"/><circle cx="0" cy="-1" r="2.2" fill="#B88AC7"/></g>
+  <rect x="313.0" y="9.5" width="81.0" height="18" rx="9" fill="#FFFFFF" stroke="#A774E0" stroke-width="0.7" opacity="0.92"/>
+  <text x="353.5" y="21.5" text-anchor="middle" class="mono-xs" fill="#A774E0">web design</text>
 
-  <!-- Title + kaomoji -->
-  <text x="62" y="68" class="title" fill="#334036">inchwork-redesign</text>
-  <text x="394" y="66" text-anchor="end" class="mono-xs" fill="#B88AC7">(｡･ω･｡)ﾉ♡</text>
+  <!-- Glossy Aero icon tile -->
+  <rect x="20" y="47" width="34" height="34" rx="11" fill="#E1CBFF" opacity="0.42" stroke="#A774E0" stroke-width="0.6"/>
+  <rect x="23" y="49" width="28" height="11" rx="5.5" fill="#FFFFFF" opacity="0.72"/>
+  <g transform="translate(37,64)"><path d="M-7 7 L-7 -1 A7 7 0 0 1 7 -1 L7 7 Z" fill="none" stroke="#A774E0" stroke-width="2"/><circle cx="0" cy="-1" r="2.2" fill="#A774E0"/></g>
 
-  <!-- Concise description -->
-  <text x="20" y="96" class="desc" fill="#5D7362">modern website redesign &amp; smooth motion</text>
-  <text x="20" y="112" class="desc" fill="#5D7362">upgrade for Inchwork Interiors (inchwork.in).</text>
+  <text x="64" y="69.5" class="title" fill="#3D2434">inchwork-redesign</text>
+  <text x="394" y="67.5" text-anchor="end" class="mono-xs" fill="#A774E0">(｡･ω･｡)ﾉ♡</text>
 
-  <!-- Tech tag pills -->
-  <rect x="20.0" y="122" width="81.0" height="20" rx="10" fill="#F6FAF6" stroke="#D7E6D8" stroke-width="0.9"/><text x="60.5" y="135.2" text-anchor="middle" class="tag" fill="#5D7362">JavaScript</text><rect x="107.0" y="122" width="49.5" height="20" rx="10" fill="#F6FAF6" stroke="#D7E6D8" stroke-width="0.9"/><text x="131.8" y="135.2" text-anchor="middle" class="tag" fill="#5D7362">React</text><rect x="162.5" y="122" width="46.0" height="20" rx="10" fill="#F6FAF6" stroke="#D7E6D8" stroke-width="0.9"/><text x="185.5" y="135.2" text-anchor="middle" class="tag" fill="#5D7362">Vite</text><rect x="214.5" y="122" width="99.9" height="20" rx="10" fill="#F6FAF6" stroke="#D7E6D8" stroke-width="0.9"/><text x="264.4" y="135.2" text-anchor="middle" class="tag" fill="#5D7362">Framer Motion</text>
+  <text x="20" y="97" class="desc" fill="#6F4C5F">modern website redesign &amp; smooth motion</text>
+  <text x="20" y="113" class="desc" fill="#6F4C5F">upgrade for Inchwork Interiors (inchwork.in).</text>
 
-  <!-- Subtle bottom-right play/open cue (nod to Winamp card inspo) -->
-  <circle cx="386" cy="132" r="10.5" fill="#F4EDF8" stroke="#B88AC7" stroke-width="0.8"/>
-  <polygon points="384,128 384,136 391,132" fill="#B88AC7"/>
+  <rect x="20.0" y="122" width="81.0" height="20" rx="10" fill="#FDF7FA" stroke="#EBCBD9" stroke-width="0.9"/><text x="60.5" y="135.2" text-anchor="middle" class="tag" fill="#6F4C5F">JavaScript</text><rect x="107.0" y="122" width="49.5" height="20" rx="10" fill="#FDF7FA" stroke="#EBCBD9" stroke-width="0.9"/><text x="131.8" y="135.2" text-anchor="middle" class="tag" fill="#6F4C5F">React</text><rect x="162.5" y="122" width="46.0" height="20" rx="10" fill="#FDF7FA" stroke="#EBCBD9" stroke-width="0.9"/><text x="185.5" y="135.2" text-anchor="middle" class="tag" fill="#6F4C5F">Vite</text><rect x="214.5" y="122" width="99.9" height="20" rx="10" fill="#FDF7FA" stroke="#EBCBD9" stroke-width="0.9"/><text x="264.4" y="135.2" text-anchor="middle" class="tag" fill="#6F4C5F">Framer Motion</text>
+
+  <!-- Glossy Aqua play/open orb -->
+  <g><circle cx="384.0" cy="132.0" r="11.5" fill="#A774E0" stroke="#FFFFFF" stroke-width="0.7"/><ellipse cx="384.0" cy="129.9" rx="9.9" ry="7.8" fill="#E1CBFF" opacity="0.72"/><ellipse cx="384.0" cy="127.2" rx="6.4" ry="3.2" fill="#FFFFFF" opacity="0.88"/><ellipse cx="384.0" cy="138.2" rx="5.8" ry="2.3" fill="#FFFFFF" opacity="0.38"/></g>
+  <polygon points="382,127.6 382,136.4 390,132" fill="#FFFFFF" stroke="#A774E0" stroke-width="0.55" opacity="0.96"/>
 </svg>
