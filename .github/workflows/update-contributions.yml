@@ -27,6 +27,11 @@ jobs:
           GITHUB_USERNAME: ${{ github.repository_owner }}
         run: python scripts/update_contributions.py
 
+      - name: Embed webfonts into the regenerated SVGs
+        run: |
+          pip install --quiet fonttools brotli
+          python scripts/embed_fonts.py assets/contributions-light.svg assets/contributions-dark.svg
+
       - name: Commit updated contribution garden
         run: |
           if [ -n "$(git status --porcelain assets/contributions-light.svg assets/contributions-dark.svg)" ]; then

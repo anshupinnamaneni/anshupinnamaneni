@@ -14,7 +14,7 @@
     <code>₊˚⊹♡</code> &nbsp;·&nbsp;
     <a href="#about">about</a> &nbsp;·&nbsp;
     <a href="#projects">projects</a> &nbsp;·&nbsp;
-    <a href="#stack">stack</a> &nbsp;·&nbsp;
+    <a href="#stack">tools</a> &nbsp;·&nbsp;
     <a href="#contributions">contributions</a> &nbsp;·&nbsp;
     <a href="mailto:anshupinnamaneni@gmail.com">say hi</a>
     &nbsp;·&nbsp; <code>♡⊹˚₊</code>
@@ -36,7 +36,7 @@
 
 <a name="about"></a>
 
-### ⊹ ࣪ ˖ &nbsp; *about me* &nbsp; <sub>`(｡•́‿•̀｡) ♡`</sub>
+### ⊹ &nbsp; *about*
 
 <div align="center">
   <picture>
@@ -48,10 +48,9 @@
 
 <br />
 
-- ₊˚⊹ &nbsp; currently building **`lousai`** — my own tiny *jarvis* powered by Gemini AI & SQLite `( •̀ᴗ•́ )و ✧`
-- ‧₊˚ &nbsp; focused on **accessible apps**, **AI tools**, **IoT**, and soft early-2000s web aesthetics `◌`
-- ⊹ ࣪ ˖ &nbsp; always chasing the feeling of a sunlit lotus pond in code `♬ ♪ ٩(ˊᗜˋ*)و`
-- ◌ &nbsp; say hello at [anshupinnamaneni@gmail.com](mailto:anshupinnamaneni@gmail.com) `♡`
+- currently building **lousai**, a private assistant that turns messy student texts into tasks and deadlines
+- i like making things that are accessible, a little bit soft, and actually useful: voice ui, iot, small ai tools
+- say hi at [anshupinnamaneni@gmail.com](mailto:anshupinnamaneni@gmail.com)
 
 <br />
 
@@ -67,7 +66,7 @@
 
 <a name="projects"></a>
 
-### ‧₊˚ &nbsp; *selected projects* &nbsp; <sub>`made by me · (ﾉ◕ヮ◕)ﾉ*:･ﾟ✧`</sub>
+### ‧₊˚ &nbsp; *projects*
 
 <div align="center">
   <table>
@@ -135,7 +134,7 @@
 </div>
 
 <div align="center">
-  <sub><code>*</code> only repositories created by me (collaborations excluded) &nbsp;·&nbsp; <code>lousai</code> is currently private <code>(｡･ω･｡)</code></sub>
+  <sub><code>lousai</code> is private for now</sub>
 </div>
 
 <br />
@@ -152,7 +151,7 @@
 
 <a name="stack"></a>
 
-### ◌ &nbsp; *tools & notes* &nbsp; <sub>`(*ˊᵕˋ*)੭ ੈ`</sub>
+### ◌ &nbsp; *tools*
 
 <div align="center">
   <picture>
@@ -176,7 +175,7 @@
 
 <a name="contributions"></a>
 
-### ✿ &nbsp; *contribution garden* &nbsp; <sub>`₍^. .^₎⟆  ₊˚⊹  auto-synced daily`</sub>
+### ✿ &nbsp; *contribution garden* &nbsp; <sub>synced daily</sub>
 
 <div align="center">
   <picture>

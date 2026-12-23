@@ -324,7 +324,7 @@ def build_svg(days: list[dict], theme: str) -> str:
       <circle cx="2" cy="2" r="0.85" fill="{dot_pattern}" opacity="{0.36 if is_dark else 0.55}"/>
     </pattern>
     <style>
-      .serif-title {{ font-family: "Palatino Linotype", "Book Antiqua", Georgia, serif; font-style: italic; font-size: 16.5px; letter-spacing: 0.4px; }}
+      .serif-title {{ font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-size: 21px; font-synthesis: none; letter-spacing: 0.4px; }}
       .mono {{ font-family: ui-monospace, "Cascadia Code", "SFMono-Regular", Menlo, Consolas, "Courier New", monospace; font-size: 11px; }}
       .mono-sm {{ font-family: ui-monospace, "Cascadia Code", "SFMono-Regular", Menlo, Consolas, "Courier New", monospace; font-size: 10.2px; }}
       .mono-xs {{ font-family: ui-monospace, "Cascadia Code", "SFMono-Regular", Menlo, Consolas, "Courier New", monospace; font-size: 9.2px; }}
@@ -360,7 +360,7 @@ def build_svg(days: list[dict], theme: str) -> str:
 
   {lotus_icon}
   <text x="44" y="28.5" class="serif-title" fill="{ink}">contribution garden</text>
-  <text x="193" y="27.5" class="mono-sm" fill="{ink_muted}">//  last 365 days  ·  synced {updated}</text>
+  <text x="218" y="27.5" class="mono-sm" fill="{ink_muted}">//  last 365 days  ·  synced {updated}</text>
 
   <!-- Mini window control dots -->
   <circle cx="808" cy="23" r="4.5" fill="{accent_soft}" stroke="{accent}" stroke-width="0.7" opacity="0.9"/>
@@ -552,7 +552,7 @@ def build_light_aero_svg(days: list[dict]) -> str:
       <stop offset="100%" stop-color="#8FDFF2" stop-opacity="0.82"/>
     </linearGradient>
     <style>
-      .serif-title {{ font-family: "Palatino Linotype", "Book Antiqua", Georgia, serif; font-style: italic; font-weight: 700; font-size: 16.5px; letter-spacing: 0.4px; }}
+      .serif-title {{ font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-size: 21px; font-synthesis: none; letter-spacing: 0.4px; }}
       .mono-sm {{ font-family: ui-monospace, "Cascadia Code", Menlo, Consolas, monospace; font-size: 10.2px; }}
       .mono-xs {{ font-family: ui-monospace, "Cascadia Code", Menlo, Consolas, monospace; font-size: 9.2px; }}
       .twinkle {{ animation: twinkle 3s ease-in-out infinite; }}
@@ -581,7 +581,7 @@ def build_light_aero_svg(days: list[dict]) -> str:
     <circle cx="0" cy="1.2" r="1.1" fill="#FFF4B8"/>
   </g>
   <text x="45" y="29.5" class="serif-title" fill="#462A3B">contribution garden</text>
-  <text x="206" y="28.5" class="mono-sm" fill="#9A7288">//  lotus pond  ·  synced {updated}</text>
+  <text x="220" y="28.5" class="mono-sm" fill="#9A7288">//  lotus pond  ·  synced {updated}</text>
 
   {orb(804, 24.5, 5.2, "#FFC2DC", "#EA659C", "#D44D85")}
   {orb(821, 24.5, 5.2, "#C8F5FF", "#5FCBE8", "#48AECB")}
