@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="414" height="162" viewBox="0 0 414 162" role="img" aria-label="lousai: your own jarvis — turns messy student texts">
+  <defs>
+    <style>
+      .title { font-family: "Palatino Linotype", "Book Antiqua", Georgia, serif; font-style: italic; font-weight: 700; font-size: 18.5px; letter-spacing: 0.3px; }
+      .desc { font-family: "Segoe UI", system-ui, -apple-system, sans-serif; font-size: 11.4px; }
+      .mono-xs { font-family: ui-monospace, "Cascadia Code", Menlo, Consolas, monospace; font-size: 9.4px; }
+      .tag { font-family: ui-monospace, "Cascadia Code", Menlo, Consolas, monospace; font-size: 9px; }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="410" height="158" rx="16" fill="#FFFFFF" stroke="#CEE0D0" stroke-width="1.2"/>
+  <path d="M2 18 Q2 2 18 2 L396 2 Q412 2 412 18 L412 34 L2 34 Z" fill="#F2F8F2"/>
+  <line x1="2" y1="34" x2="412" y2="34" stroke="#D7E6D8" stroke-width="1"/>
+
+  <!-- Winamp-inspired mini header bar -->
+  <circle cx="18" cy="18" r="4" fill="#E47A9A"/>
+  <text x="29" y="21.5" class="mono-xs" fill="#8BA08E">01.repo</text>
+  <rect x="332.6" y="9" width="61.4" height="18" rx="9" fill="#FCECF1" stroke="#E47A9A" stroke-width="0.7" opacity="0.95"/>
+  <text x="363.3" y="21" text-anchor="middle" class="mono-xs" fill="#E47A9A">private</text>
+
+  <!-- Motif icon tile -->
+  <rect x="20" y="47" width="32" height="32" rx="10" fill="#FCECF1"/>
+  <g transform="translate(36,63)"><path d="M0 -8 C1.4 -2.5 2.5 -1.4 8 0 C2.5 1.4 1.4 2.5 0 8 C-1.4 2.5 -2.5 1.4 -8 0 C-2.5 -1.4 -1.4 -2.5 0 -8 Z" fill="#E47A9A"/></g>
+
+  <!-- Title + kaomoji -->
+  <text x="62" y="68" class="title" fill="#334036">lousai</text>
+  <text x="394" y="66" text-anchor="end" class="mono-xs" fill="#E47A9A">( •̀ᴗ•́ )و ✧</text>
+
+  <!-- Concise description -->
+  <text x="20" y="96" class="desc" fill="#5D7362">your own jarvis — turns messy student texts</text>
+  <text x="20" y="112" class="desc" fill="#5D7362">into structured tasks &amp; deadlines via gemini.</text>
+
+  <!-- Tech tag pills -->
+  <rect x="20.0" y="122" width="55.8" height="20" rx="10" fill="#F6FAF6" stroke="#D7E6D8" stroke-width="0.9"/><text x="47.9" y="135.2" text-anchor="middle" class="tag" fill="#5D7362">Python</text><rect x="81.8" y="122" width="81.0" height="20" rx="10" fill="#F6FAF6" stroke="#D7E6D8" stroke-width="0.9"/><text x="122.3" y="135.2" text-anchor="middle" class="tag" fill="#5D7362">Gemini API</text><rect x="168.8" y="122" width="68.4" height="20" rx="10" fill="#F6FAF6" stroke="#D7E6D8" stroke-width="0.9"/><text x="203.0" y="135.2" text-anchor="middle" class="tag" fill="#5D7362">Pydantic</text><rect x="243.2" y="122" width="55.8" height="20" rx="10" fill="#F6FAF6" stroke="#D7E6D8" stroke-width="0.9"/><text x="271.1" y="135.2" text-anchor="middle" class="tag" fill="#5D7362">SQLite</text>
+
+  <!-- Subtle bottom-right play/open cue (nod to Winamp card inspo) -->
+  <circle cx="386" cy="132" r="10.5" fill="#FCECF1" stroke="#E47A9A" stroke-width="0.8"/>
+  <polygon points="384,128 384,136 391,132" fill="#E47A9A"/>
+</svg>

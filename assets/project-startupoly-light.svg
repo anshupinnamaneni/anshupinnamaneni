@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="414" height="162" viewBox="0 0 414 162" role="img" aria-label="startupoly-equinox-2k26: Startupoly Live Control Center built for">
+  <defs>
+    <style>
+      .title { font-family: "Palatino Linotype", "Book Antiqua", Georgia, serif; font-style: italic; font-weight: 700; font-size: 15.8px; letter-spacing: 0.3px; }
+      .desc { font-family: "Segoe UI", system-ui, -apple-system, sans-serif; font-size: 11.4px; }
+      .mono-xs { font-family: ui-monospace, "Cascadia Code", Menlo, Consolas, monospace; font-size: 9.4px; }
+      .tag { font-family: ui-monospace, "Cascadia Code", Menlo, Consolas, monospace; font-size: 9px; }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="410" height="158" rx="16" fill="#FFFFFF" stroke="#CEE0D0" stroke-width="1.2"/>
+  <path d="M2 18 Q2 2 18 2 L396 2 Q412 2 412 18 L412 34 L2 34 Z" fill="#F2F8F2"/>
+  <line x1="2" y1="34" x2="412" y2="34" stroke="#D7E6D8" stroke-width="1"/>
+
+  <!-- Winamp-inspired mini header bar -->
+  <circle cx="18" cy="18" r="4" fill="#768EC4"/>
+  <text x="29" y="21.5" class="mono-xs" fill="#8BA08E">04.repo</text>
+  <rect x="320.2" y="9" width="73.80000000000001" height="18" rx="9" fill="#ECF1FA" stroke="#768EC4" stroke-width="0.7" opacity="0.95"/>
+  <text x="357.1" y="21" text-anchor="middle" class="mono-xs" fill="#768EC4">event app</text>
+
+  <!-- Motif icon tile -->
+  <rect x="20" y="47" width="32" height="32" rx="10" fill="#ECF1FA"/>
+  <g transform="translate(36,63)"><rect x="-7" y="-7" width="5.5" height="5.5" rx="1.5" fill="#768EC4"/><rect x="1.5" y="-7" width="5.5" height="5.5" rx="1.5" fill="#768EC4" opacity="0.65"/><rect x="-7" y="1.5" width="5.5" height="5.5" rx="1.5" fill="#768EC4" opacity="0.65"/><rect x="1.5" y="1.5" width="5.5" height="5.5" rx="1.5" fill="#768EC4"/></g>
+
+  <!-- Title + kaomoji -->
+  <text x="62" y="68" class="title" fill="#334036">startupoly-equinox-2k26</text>
+  <text x="394" y="66" text-anchor="end" class="mono-xs" fill="#768EC4">(ﾉ◕ヮ◕)ﾉ*:･ﾟ</text>
+
+  <!-- Concise description -->
+  <text x="20" y="96" class="desc" fill="#5D7362">Startupoly Live Control Center built for</text>
+  <text x="20" y="112" class="desc" fill="#5D7362">real-time tracking at Equinox 2K26.</text>
+
+  <!-- Tech tag pills -->
+  <rect x="20.0" y="122" width="81.0" height="20" rx="10" fill="#F6FAF6" stroke="#D7E6D8" stroke-width="0.9"/><text x="60.5" y="135.2" text-anchor="middle" class="tag" fill="#5D7362">TypeScript</text><rect x="107.0" y="122" width="49.5" height="20" rx="10" fill="#F6FAF6" stroke="#D7E6D8" stroke-width="0.9"/><text x="131.8" y="135.2" text-anchor="middle" class="tag" fill="#5D7362">React</text><rect x="162.5" y="122" width="68.4" height="20" rx="10" fill="#F6FAF6" stroke="#D7E6D8" stroke-width="0.9"/><text x="196.7" y="135.2" text-anchor="middle" class="tag" fill="#5D7362">Tailwind</text><rect x="236.9" y="122" width="68.4" height="20" rx="10" fill="#F6FAF6" stroke="#D7E6D8" stroke-width="0.9"/><text x="271.1" y="135.2" text-anchor="middle" class="tag" fill="#5D7362">Supabase</text>
+
+  <!-- Subtle bottom-right play/open cue (nod to Winamp card inspo) -->
+  <circle cx="386" cy="132" r="10.5" fill="#ECF1FA" stroke="#768EC4" stroke-width="0.8"/>
+  <polygon points="384,128 384,136 391,132" fill="#768EC4"/>
+</svg>

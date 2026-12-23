@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="414" height="162" viewBox="0 0 414 162" role="img" aria-label="inchwork-redesign: modern website redesign &amp; smooth motion">
+  <defs>
+    <style>
+      .title { font-family: "Palatino Linotype", "Book Antiqua", Georgia, serif; font-style: italic; font-weight: 700; font-size: 18.5px; letter-spacing: 0.3px; }
+      .desc { font-family: "Segoe UI", system-ui, -apple-system, sans-serif; font-size: 11.4px; }
+      .mono-xs { font-family: ui-monospace, "Cascadia Code", Menlo, Consolas, monospace; font-size: 9.4px; }
+      .tag { font-family: ui-monospace, "Cascadia Code", Menlo, Consolas, monospace; font-size: 9px; }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="410" height="158" rx="16" fill="#1B231D" stroke="#425546" stroke-width="1.2"/>
+  <path d="M2 18 Q2 2 18 2 L396 2 Q412 2 412 18 L412 34 L2 34 Z" fill="#222C24"/>
+  <line x1="2" y1="34" x2="412" y2="34" stroke="#364639" stroke-width="1"/>
+
+  <!-- Winamp-inspired mini header bar -->
+  <circle cx="18" cy="18" r="4" fill="#D5B5E6"/>
+  <text x="29" y="21.5" class="mono-xs" fill="#738776">05.repo</text>
+  <rect x="314.0" y="9" width="80.0" height="18" rx="9" fill="#27202C" stroke="#D5B5E6" stroke-width="0.7" opacity="0.95"/>
+  <text x="354.0" y="21" text-anchor="middle" class="mono-xs" fill="#D5B5E6">web design</text>
+
+  <!-- Motif icon tile -->
+  <rect x="20" y="47" width="32" height="32" rx="10" fill="#27202C"/>
+  <g transform="translate(36,63)"><path d="M-7 7 L-7 -1 A7 7 0 0 1 7 -1 L7 7 Z" fill="none" stroke="#D5B5E6" stroke-width="2"/><circle cx="0" cy="-1" r="2.2" fill="#D5B5E6"/></g>
+
+  <!-- Title + kaomoji -->
+  <text x="62" y="68" class="title" fill="#F0F5EE">inchwork-redesign</text>
+  <text x="394" y="66" text-anchor="end" class="mono-xs" fill="#D5B5E6">(｡･ω･｡)ﾉ♡</text>
+
+  <!-- Concise description -->
+  <text x="20" y="96" class="desc" fill="#A7BBA9">modern website redesign &amp; smooth motion</text>
+  <text x="20" y="112" class="desc" fill="#A7BBA9">upgrade for Inchwork Interiors (inchwork.in).</text>
+
+  <!-- Tech tag pills -->
+  <rect x="20.0" y="122" width="81.0" height="20" rx="10" fill="#243027" stroke="#3B4D3E" stroke-width="0.9"/><text x="60.5" y="135.2" text-anchor="middle" class="tag" fill="#A7BBA9">JavaScript</text><rect x="107.0" y="122" width="49.5" height="20" rx="10" fill="#243027" stroke="#3B4D3E" stroke-width="0.9"/><text x="131.8" y="135.2" text-anchor="middle" class="tag" fill="#A7BBA9">React</text><rect x="162.5" y="122" width="46.0" height="20" rx="10" fill="#243027" stroke="#3B4D3E" stroke-width="0.9"/><text x="185.5" y="135.2" text-anchor="middle" class="tag" fill="#A7BBA9">Vite</text><rect x="214.5" y="122" width="99.9" height="20" rx="10" fill="#243027" stroke="#3B4D3E" stroke-width="0.9"/><text x="264.4" y="135.2" text-anchor="middle" class="tag" fill="#A7BBA9">Framer Motion</text>
+
+  <!-- Subtle bottom-right play/open cue (nod to Winamp card inspo) -->
+  <circle cx="386" cy="132" r="10.5" fill="#27202C" stroke="#D5B5E6" stroke-width="0.8"/>
+  <polygon points="384,128 384,136 391,132" fill="#D5B5E6"/>
+</svg>

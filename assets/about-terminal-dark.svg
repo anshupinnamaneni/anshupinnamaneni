@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="284" viewBox="0 0 860 284" role="img" aria-label="About anshu — botanical lotus terminal card">
+  <defs>
+    <linearGradient id="abt-bg-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#161E18"/>
+      <stop offset="100%" stop-color="#1C251E"/>
+    </linearGradient>
+    <radialGradient id="abt-lotus-glow-dark" cx="17%" cy="54%" r="24%">
+      <stop offset="0%" stop-color="#F28CA6" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#F28CA6" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .ascii {
+        font-family: ui-monospace, "Cascadia Code", "SFMono-Regular", Menlo, Consolas, "Courier New", monospace;
+        font-size: 11.4px;
+        font-weight: 700;
+        letter-spacing: 0.2px;
+      }
+      .mono { font-family: ui-monospace, "Cascadia Code", "SFMono-Regular", Menlo, Consolas, "Courier New", monospace; font-size: 11.2px; }
+      .mono-sm { font-family: ui-monospace, "Cascadia Code", "SFMono-Regular", Menlo, Consolas, "Courier New", monospace; font-size: 10.4px; }
+      .mono-xs { font-family: ui-monospace, "Cascadia Code", "SFMono-Regular", Menlo, Consolas, "Courier New", monospace; font-size: 9.4px; }
+      .serif-sm { font-family: "Palatino Linotype", "Book Antiqua", Georgia, serif; font-style: italic; font-size: 13px; }
+      .breathe { animation: breathe 4.2s ease-in-out infinite; }
+      @keyframes breathe { 0%,100% { opacity: 0.82; } 50% { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) { .breathe { animation: none; } }
+    </style>
+  </defs>
+
+  <rect x="4" y="4" width="852" height="276" rx="18" fill="url(#abt-bg-dark)" stroke="#4E6352" stroke-width="1.3"/>
+  <rect x="4" y="4" width="852" height="276" rx="18" fill="url(#abt-lotus-glow-dark)"/>
+
+  <!-- Retro Notepad / Terminal chrome header -->
+  <path d="M4 22 Q4 4 22 4 L838 4 Q856 4 856 22 L856 40 L4 40 Z" fill="#222E25"/>
+  <line x1="4" y1="40" x2="856" y2="40" stroke="#3B4D3F" stroke-width="1"/>
+  <circle cx="24" cy="22" r="4.5" fill="#F6CAD6" stroke="#F28CA6" stroke-width="0.7"/>
+  <circle cx="40" cy="22" r="4.5" fill="#9BC56B" opacity="0.88"/>
+  <circle cx="56" cy="22" r="4.5" fill="#EFE39C" opacity="0.88"/>
+  <text x="76" y="26" class="mono-sm" fill="#A4BA9F">anshu@lotus-terminal  —  fastfetch  ·  <tspan fill="#728775">File  Edit  View  Help</tspan></text>
+  <text x="836" y="26" text-anchor="end" class="mono-sm" fill="#F28CA6">(｡•́‿•̀｡)</text>
+
+  <!-- Left panel: ASCII Lotus -->
+  <rect x="22" y="56" width="256" height="186" rx="14" fill="#18211A" stroke="#445848" stroke-width="1"/>
+  <g class="breathe"><text x="150" y="84.0" text-anchor="middle" xml:space="preserve" class="ascii" fill="#F6CAD6">          .:+:.          </text><text x="150" y="97.4" text-anchor="middle" xml:space="preserve" class="ascii" fill="#F6CAD6">       .::#@@@#::.       </text><text x="150" y="110.8" text-anchor="middle" xml:space="preserve" class="ascii" fill="#F6CAD6">      :=*@@@@@@@*=:      </text><text x="150" y="124.2" text-anchor="middle" xml:space="preserve" class="ascii" fill="#F28CA6">  ..  +@#@@@@@@@#@+  ..  </text><text x="150" y="137.6" text-anchor="middle" xml:space="preserve" class="ascii" fill="#F28CA6"> :@@#-.*@@@%#%@@@*.-#@@: </text><text x="150" y="151.0" text-anchor="middle" xml:space="preserve" class="ascii" fill="#F28CA6"> =@@@@#:=@@*.*@@=:#@@@@= </text><text x="150" y="164.4" text-anchor="middle" xml:space="preserve" class="ascii" fill="#F28CA6"> .#@@@@@+=#@#@#=+@@@@@#. </text><text x="150" y="177.8" text-anchor="middle" xml:space="preserve" class="ascii" fill="#F28CA6">  .*@@@@@*+%@%+*@@@@@*.  </text><text x="150" y="191.2" text-anchor="middle" xml:space="preserve" class="ascii" fill="#F28CA6">   .:*@@@@#####@@@@*:.   </text><text x="150" y="204.6" text-anchor="middle" xml:space="preserve" class="ascii" fill="#9BC56B">   -=+*%@@@@@@@@@%*+=-   </text><text x="150" y="218.0" text-anchor="middle" xml:space="preserve" class="ascii" fill="#9BC56B">    .:-=+*#####*+=-:.    </text><text x="150" y="231.4" text-anchor="middle" xml:space="preserve" class="ascii" fill="#9BC56B">        ..:::::..        </text></g>
+  <text x="150" y="264" text-anchor="middle" class="mono-xs" fill="#728775">lotus.ascii</text>
+
+  <!-- Vertical separator label inside left box -->
+  <text x="150" y="69" text-anchor="middle" class="mono-xs" fill="#728775">──  ⊹  bloom.exe  ⊹  ──</text>
+
+  <!-- Right top box: about.txt -->
+  <rect x="296" y="56" width="542" height="102" rx="14" fill="#18211A" stroke="#445848" stroke-width="1"/>
+  <rect x="314" y="48" width="90" height="16" rx="8" fill="#222E25" stroke="#3B4D3F" stroke-width="0.9"/>
+  <text x="359" y="59.2" text-anchor="middle" class="mono-xs" fill="#EFE39C">about.txt</text>
+
+  <text x="318" y="83" class="mono" fill="#F28CA6">user    </text><text x="394" y="83" class="mono" fill="#E7EFE4">anshu (she/her)  <tspan fill="#728775">//  ♬ ♪ ٩(ˊᗜˋ*)و</tspan></text>
+  <text x="318" y="102" class="mono" fill="#9BC56B">role    </text><text x="394" y="102" class="mono" fill="#E7EFE4">b.tech cse student  ·  builder &amp; visual thinker</text>
+  <text x="318" y="121" class="mono" fill="#9ECAE6">builds  </text><text x="394" y="121" class="mono" fill="#E7EFE4">ai assistants · accessible web · iot · soft ui</text>
+  <text x="318" y="140" class="mono" fill="#CBB8E6">motto   </text><text x="394" y="140" class="serif-sm" fill="#A4BA9F">"make tech feel gentle, clever &amp; a little dreamy"</text>
+
+  <!-- Right bottom box: session.sys -->
+  <rect x="296" y="174" width="542" height="68" rx="14" fill="#18211A" stroke="#445848" stroke-width="1"/>
+  <rect x="314" y="166" width="98" height="16" rx="8" fill="#222E25" stroke="#3B4D3F" stroke-width="0.9"/>
+  <text x="363" y="177.2" text-anchor="middle" class="mono-xs" fill="#9BC56B">session.sys</text>
+
+  <text x="318.0" y="202.0" class="mono-sm" fill="#A4BA9F">creativity</text><rect x="402.0" y="193.8" width="110" height="8.5" rx="4.25" fill="#2A362D"/><rect x="402.0" y="193.8" width="103.4" height="8.5" rx="4.25" fill="#9BC56B"/><text x="520.0" y="202.0" class="mono-xs" fill="#728775">94%</text>
+  <text x="318.0" y="224.0" class="mono-sm" fill="#A4BA9F">curiosity </text><rect x="402.0" y="215.8" width="110" height="8.5" rx="4.25" fill="#2A362D"/><rect x="402.0" y="215.8" width="100.1" height="8.5" rx="4.25" fill="#F28CA6"/><text x="520.0" y="224.0" class="mono-xs" fill="#728775">91%</text>
+  <text x="580.0" y="202.0" class="mono-sm" fill="#A4BA9F">matcha    </text><rect x="664.0" y="193.8" width="110" height="8.5" rx="4.25" fill="#2A362D"/><rect x="664.0" y="193.8" width="83.6" height="8.5" rx="4.25" fill="#EFE39C"/><text x="782.0" y="202.0" class="mono-xs" fill="#728775">76%</text>
+  <text x="580.0" y="224.0" class="mono-sm" fill="#A4BA9F">sleep     </text><rect x="664.0" y="215.8" width="110" height="8.5" rx="4.25" fill="#2A362D"/><rect x="664.0" y="215.8" width="41.8" height="8.5" rx="4.25" fill="#CBB8E6"/><text x="782.0" y="224.0" class="mono-xs" fill="#728775">38%</text>
+
+  <!-- Bottom palette swatch row (straight from the pinned terminal inspo) -->
+  <text x="302" y="263.5" class="mono-xs" fill="#728775">palette  //  lotus whisper &amp; botanical terminal  ·  last synced softly</text>
+  <circle cx="736" cy="260" r="4.8" fill="#F6CAD6" opacity="0.92"/><circle cx="754" cy="260" r="4.8" fill="#F28CA6" opacity="0.92"/><circle cx="772" cy="260" r="4.8" fill="#9BC56B" opacity="0.92"/><circle cx="790" cy="260" r="4.8" fill="#EFE39C" opacity="0.92"/><circle cx="808" cy="260" r="4.8" fill="#9ECAE6" opacity="0.92"/><circle cx="826" cy="260" r="4.8" fill="#CBB8E6" opacity="0.92"/>
+</svg>

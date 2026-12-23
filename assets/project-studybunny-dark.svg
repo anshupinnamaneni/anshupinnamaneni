@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="414" height="162" viewBox="0 0 414 162" role="img" aria-label="study-bunny: a cutesy productivity dashboard — soft focus">
+  <defs>
+    <style>
+      .title { font-family: "Palatino Linotype", "Book Antiqua", Georgia, serif; font-style: italic; font-weight: 700; font-size: 18.5px; letter-spacing: 0.3px; }
+      .desc { font-family: "Segoe UI", system-ui, -apple-system, sans-serif; font-size: 11.4px; }
+      .mono-xs { font-family: ui-monospace, "Cascadia Code", Menlo, Consolas, monospace; font-size: 9.4px; }
+      .tag { font-family: ui-monospace, "Cascadia Code", Menlo, Consolas, monospace; font-size: 9px; }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="410" height="158" rx="16" fill="#1B231D" stroke="#425546" stroke-width="1.2"/>
+  <path d="M2 18 Q2 2 18 2 L396 2 Q412 2 412 18 L412 34 L2 34 Z" fill="#222C24"/>
+  <line x1="2" y1="34" x2="412" y2="34" stroke="#364639" stroke-width="1"/>
+
+  <!-- Winamp-inspired mini header bar -->
+  <circle cx="18" cy="18" r="4" fill="#EFE39C"/>
+  <text x="29" y="21.5" class="mono-xs" fill="#738776">06.repo</text>
+  <rect x="338" y="9" width="56" height="18" rx="9" fill="#29271E" stroke="#EFE39C" stroke-width="0.7" opacity="0.95"/>
+  <text x="366.0" y="21" text-anchor="middle" class="mono-xs" fill="#EFE39C">wip ◌</text>
+
+  <!-- Motif icon tile -->
+  <rect x="20" y="47" width="32" height="32" rx="10" fill="#29271E"/>
+  <g transform="translate(36,63)"><ellipse cx="-3.6" cy="-5.2" rx="2.1" ry="4.6" fill="#EFE39C"/><ellipse cx="3.6" cy="-5.2" rx="2.1" ry="4.6" fill="#EFE39C"/><circle cx="0" cy="2" r="6" fill="#EFE39C" opacity="0.9"/></g>
+
+  <!-- Title + kaomoji -->
+  <text x="62" y="68" class="title" fill="#F0F5EE">study-bunny</text>
+  <text x="394" y="66" text-anchor="end" class="mono-xs" fill="#EFE39C">₍^. .^₎⟆</text>
+
+  <!-- Concise description -->
+  <text x="20" y="96" class="desc" fill="#A7BBA9">a cutesy productivity dashboard — soft focus</text>
+  <text x="20" y="112" class="desc" fill="#A7BBA9">habits &amp; gentle daily study tracking.</text>
+
+  <!-- Tech tag pills -->
+  <rect x="20.0" y="122" width="93.6" height="20" rx="10" fill="#243027" stroke="#3B4D3E" stroke-width="0.9"/><text x="66.8" y="135.2" text-anchor="middle" class="tag" fill="#A7BBA9">Productivity</text><rect x="119.6" y="122" width="62.1" height="20" rx="10" fill="#243027" stroke="#3B4D3E" stroke-width="0.9"/><text x="150.7" y="135.2" text-anchor="middle" class="tag" fill="#A7BBA9">Cozy UI</text><rect x="187.7" y="122" width="87.3" height="20" rx="10" fill="#243027" stroke="#3B4D3E" stroke-width="0.9"/><text x="231.3" y="135.2" text-anchor="middle" class="tag" fill="#A7BBA9">Coming Soon</text>
+
+  <!-- Subtle bottom-right play/open cue (nod to Winamp card inspo) -->
+  <circle cx="386" cy="132" r="10.5" fill="#29271E" stroke="#EFE39C" stroke-width="0.8"/>
+  <polygon points="384,128 384,136 391,132" fill="#EFE39C"/>
+</svg>
